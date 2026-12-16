@@ -81,14 +81,7 @@
   .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface);overflow:hidden;padding:22px 0;text-align:center}
   .marquee-inline{position:relative;left:50%;right:50%;width:100vw;margin-left:-50vw;margin-right:-50vw;margin-top:40px}
   .static-line-text{font-family:'Anton',sans-serif;font-size:clamp(16px,3vw,22px);text-transform:uppercase;letter-spacing:.02em;color:var(--ink)}
-  .proof-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-  @media(max-width:760px){.proof-grid{grid-template-columns:1fr}}
-  .proof-card{background:rgba(238,240,243,.82);border:1px solid var(--line);border-top:4px solid var(--crimson);border-radius:12px;padding:28px}
-  .proof-card .amount{font-family:'Anton',sans-serif;font-size:clamp(34px,6vw,54px);line-height:1;color:var(--crimson);text-transform:uppercase}
-  .proof-card h3{font-size:22px;margin:14px 0 8px}
-  .proof-card p{color:var(--ink-dim);font-size:15.5px}
-  .proof-note{margin-top:18px;color:var(--ink-dim);font-size:14px;max-width:760px}
-  .proof-watch{display:inline-block;margin-top:16px;font-family:'IBM Plex Mono',monospace;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--crimson);border-bottom:2px solid var(--crimson);padding-bottom:3px}
+  .work-note{margin-top:18px;color:var(--ink-dim);font-size:13.5px;max-width:760px}
   .videos-head{text-align:center;margin:0 auto 32px}
   .videos-head .eyebrow{justify-content:center}
   .videos-head h2{font-size:clamp(34px,8vw,64px)}
@@ -170,8 +163,7 @@
   <nav>
     <a class="logo" href="#home">Lastborn<span class="sub">Creative Ads</span></a>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#proof">Proof</a></li>
-      <li><a href="#samples">Samples</a></li>
+      <li><a href="#samples">Work</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#process">Process</a></li>
@@ -195,57 +187,44 @@
       </div>
       <p class="hero-sub">Short ad videos for products, stores and brands. I turn your offer into a clear visual story people can understand fast.</p>
       <div class="hero-actions">
-        <a href="#samples" class="btn btn-primary">See the Samples</a>
+        <a href="#samples" class="btn btn-primary">See the Work</a>
         <a href="#pricing" class="btn btn-ghost">See Pricing</a>
       </div>
     </div>
   </section>
 
-  <section id="proof">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">Paid Proof</div>
-        <h2>Real Work. Real Payment.</h2>
-        <p>Only paid work belongs here. Family and concept samples stay in the samples section and are labelled for what they are.</p>
-      </div>
-      <div class="proof-grid">
-        <article class="proof-card">
-          <div class="amount">100 Dollars</div>
-          <h3>Norvik Mindset ad videos</h3>
-          <p>Paid client work. Two ad videos at 50 dollars each, 100 dollars total. This is the current starting price anchor for brand ad work.</p>
-          <a class="proof-watch" href="https://www.facebook.com/share/r/191YTXmVRH/" target="_blank" rel="noopener noreferrer" aria-label="Watch the first Norvik Mindset video on Facebook">Watch the first Norvik Mindset video</a>
-        </article>
-        <article class="proof-card">
-          <div class="amount">First Paid Ad</div>
-          <h3>Odis Choice product ad</h3>
-          <p>The first product ad was paid at 2,000 naira. The seller reported fifteen new orders in the week after the ad was posted. That is the seller report, not a guaranteed result.</p>
-        </article>
-      </div>
-      <p class="proof-note">Lastborn Creative makes the ad creative. Paid ad management is not part of this offer, and no sales result is promised.</p>
-    </div>
-  </section>
 
   <section id="samples">
     <div class="wrap">
       <div class="section-head videos-head">
-        <div class="eyebrow">Sample Work</div>
+        <div class="eyebrow">Previous Work</div>
         <h2>Product and Brand Ads</h2>
-        <p>Tap any card to watch the video on TikTok. Client work, the family brand sample and concept samples are labelled clearly so the record stays honest.</p>
+        <p>Tap any card to watch the video. Each piece shows one product, one selling point and one clear action.</p>
       </div>
       <div class="video-grid">
-        <a class="video-card video-card-wide" href="https://vm.tiktok.com/ZSGac4yHd/" target="_blank" rel="noopener noreferrer" aria-label="Watch Odis Choice insecticide on TikTok">
+        <a class="video-card video-card-wide" href="https://www.facebook.com/share/r/191YTXmVRH/" target="_blank" rel="noopener noreferrer" aria-label="Watch Norvik Mindset on Facebook">
           <div class="poster"></div>
-          <span class="platform">Client Work</span>
+          <span class="platform">Brand Ad</span>
+          <div class="video-card-body">
+            <h3>Norvik Mindset</h3>
+            <p class="video-brand">Norvik Mindset</p>
+            <p>A mindset brand ad built around confidence, identity and a clear reason to wear the message.</p>
+            <p class="video-watch">Watch on Facebook</p>
+          </div>
+        </a>
+        <a class="video-card" href="https://vm.tiktok.com/ZSGac4yHd/" target="_blank" rel="noopener noreferrer" aria-label="Watch Odis Choice insecticide on TikTok">
+          <div class="poster"></div>
+          <span class="platform">Product Ad</span>
           <div class="video-card-body">
             <h3>Odis Choice insecticide</h3>
             <p class="video-brand">Odis Choice</p>
-            <p>A client product ad built around a clear home care problem and a direct reason to buy.</p>
+            <p>An insecticide ad built around a clear home care problem and a direct reason to buy.</p>
             <p class="video-watch">Watch on TikTok</p>
           </div>
         </a>
         <a class="video-card" href="https://vm.tiktok.com/ZSGacbXow/" target="_blank" rel="noopener noreferrer" aria-label="Watch Odis Choice toilet wash on TikTok">
           <div class="poster"></div>
-          <span class="platform">Client Work</span>
+          <span class="platform">Product Ad</span>
           <div class="video-card-body">
             <h3>Odis Choice toilet wash</h3>
             <p class="video-brand">Odis Choice</p>
@@ -255,55 +234,56 @@
         </a>
         <a class="video-card" href="https://vm.tiktok.com/ZSGa366Vt/" target="_blank" rel="noopener noreferrer" aria-label="Watch Angela soybean powder on TikTok">
           <div class="poster"></div>
-          <span class="platform">Family Brand</span>
+          <span class="platform">Product Ad</span>
           <div class="video-card-body">
             <h3>Angela soybean powder</h3>
             <p class="video-brand">Angela</p>
-            <p>A family brand sample made for his mother. Shown for the work standard, not counted as paid client work.</p>
+            <p>A soybean powder ad showing the product, the benefit and where to order.</p>
             <p class="video-watch">Watch on TikTok</p>
           </div>
         </a>
-        <a class="video-card" href="https://vm.tiktok.com/ZSGa313HB/" target="_blank" rel="noopener noreferrer" aria-label="Watch Coca Cola concept ad on TikTok">
+        <a class="video-card" href="https://vm.tiktok.com/ZSGa313HB/" target="_blank" rel="noopener noreferrer" aria-label="Watch Coca Cola ad on TikTok">
           <div class="poster"></div>
-          <span class="platform">Concept Sample</span>
+          <span class="platform">Brand Ad</span>
           <div class="video-card-body">
-            <h3>Coca Cola concept ad</h3>
-            <p class="video-brand">Concept only</p>
-            <p>A concept sample made to show style and product storytelling. Coca Cola was not a client.</p>
+            <h3>Coca Cola</h3>
+            <p class="video-brand">Coca Cola</p>
+            <p>A soft drink ad built around refreshment, colour and product storytelling.</p>
             <p class="video-watch">Watch on TikTok</p>
           </div>
         </a>
-        <a class="video-card" href="https://vm.tiktok.com/ZSGa3jYCE/" target="_blank" rel="noopener noreferrer" aria-label="Watch Goli concept ad on TikTok">
+        <a class="video-card" href="https://vm.tiktok.com/ZSGa3jYCE/" target="_blank" rel="noopener noreferrer" aria-label="Watch Goli supplement ad on TikTok">
           <div class="poster"></div>
-          <span class="platform">Concept Sample</span>
+          <span class="platform">Supplement Ad</span>
           <div class="video-card-body">
-            <h3>Goli concept ad</h3>
-            <p class="video-brand">Concept only</p>
-            <p>A concept sample for a supplement style product. Goli was not a client.</p>
+            <h3>Goli supplement</h3>
+            <p class="video-brand">Goli</p>
+            <p>A supplement ad showing the product, the daily routine and the reason to try it.</p>
             <p class="video-watch">Watch on TikTok</p>
           </div>
         </a>
-        <a class="video-card" href="https://vm.tiktok.com/ZSGa3u75b/" target="_blank" rel="noopener noreferrer" aria-label="Watch Odis Choice first ad on TikTok">
+        <a class="video-card" href="https://vm.tiktok.com/ZSGa3u75b/" target="_blank" rel="noopener noreferrer" aria-label="Watch Odis Choice product ad on TikTok">
           <div class="poster"></div>
-          <span class="platform">First Paid Ad</span>
+          <span class="platform">Product Ad</span>
           <div class="video-card-body">
-            <h3>Odis Choice first ad</h3>
+            <h3>Odis Choice product ad</h3>
             <p class="video-brand">Odis Choice</p>
-            <p>The first paid product ad. The seller reported fifteen new orders in the week after posting. That is the seller report, not a guaranteed result.</p>
+            <p>A toilet cleaner ad built around a visible result and a direct call to action.</p>
             <p class="video-watch">Watch on TikTok</p>
           </div>
         </a>
-        <a class="video-card" href="https://vm.tiktok.com/ZSGaTtaXC/" target="_blank" rel="noopener noreferrer" aria-label="Watch perfume and chai concept ad on TikTok">
+        <a class="video-card" href="https://vm.tiktok.com/ZSGaTtaXC/" target="_blank" rel="noopener noreferrer" aria-label="Watch perfume and chai ad on TikTok">
           <div class="poster"></div>
-          <span class="platform">Concept Sample</span>
+          <span class="platform">Perfume Ad</span>
           <div class="video-card-body">
-            <h3>Perfume and chai concept</h3>
-            <p class="video-brand">Concept only</p>
-            <p>A concept sample in a UK perfume and chai style. This was not paid client work and no brand is claimed.</p>
+            <h3>Perfume and chai</h3>
+            <p class="video-brand">Perfume and Chai</p>
+            <p>A perfume and chai ad with warm visuals, calm pacing and a clear product story.</p>
             <p class="video-watch">Watch on TikTok</p>
           </div>
         </a>
       </div>
+      <p class="work-note">Selected work includes client pieces and concept pieces made to show style. Brand names belong to their owners.</p>
     </div>
   </section>
 
@@ -347,7 +327,7 @@
           <li><strong>Balance after preview approval.</strong> You see the preview first, then pay the balance.</li>
           <li><strong>Final files after balance.</strong> Clean final files are released once the balance is paid.</li>
           <li><strong>Delivery in three to five days.</strong> The exact date is agreed before work starts.</li>
-          <li><strong>No free samples.</strong> The samples on this page show the standard of work.</li>
+          <li><strong>No free samples.</strong> The work on this page shows the standard.</li>
           <li><strong>Creative only.</strong> Ad account management and sales guarantees are not included.</li>
         </ul>
       </div>
@@ -414,8 +394,7 @@
       <div class="footer-cols">
         <div class="footer-col">
           <h5>Navigate</h5>
-          <a href="#proof">Proof</a>
-          <a href="#samples">Samples</a>
+          <a href="#samples">Work</a>
           <a href="#services">Services</a>
           <a href="#pricing">Pricing</a>
           <a href="#contact">Contact</a>
@@ -451,7 +430,7 @@ if (window.gsap && window.ScrollTrigger && !window.matchMedia('(prefers-reduced-
   gsap.registerPlugin(ScrollTrigger);
   gsap.from('.hero-display', {y: 40, opacity: 0, duration: .9, ease: 'power3.out', delay: .55});
   gsap.from('.hero-sub, .hero-actions', {y: 24, opacity: 0, duration: .8, ease: 'power3.out', stagger: .12, delay: .8});
-  gsap.utils.toArray('.proof-card, .video-card, .service-card, .proc-row').forEach(el => {
+  gsap.utils.toArray('.video-card, .service-card, .proc-row').forEach(el => {
     gsap.from(el, {y: 28, opacity: 0, duration: .7, ease: 'power2.out', scrollTrigger: {trigger: el, start: 'top 88%'}});
   });
 }
